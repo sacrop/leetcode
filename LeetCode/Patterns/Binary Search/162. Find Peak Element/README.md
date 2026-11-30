@@ -1,6 +1,6 @@
 # 📝 162. Find Peak Element (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/find-peak-element/?envType=problem-list-v2&envId=array)
+🔗 [Problem Link](https://leetcode.com/problems/find-peak-element/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -8,8 +8,8 @@
 Array, Binary Search
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 0 ms
+- **Memory:** 43.7 MB
 
 ---
 
@@ -23,7 +23,7 @@ You may imagine that  `nums[-1] = nums[n] = -∞` . In other words, an element i
 
 You must write an algorithm that runs in  `O(log n)`  time.
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: nums = [1,2,3,1]
